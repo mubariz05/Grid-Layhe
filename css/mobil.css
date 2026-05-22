@@ -1,0 +1,54 @@
+/* =========================
+   MOBILE (max-width: 768px)
+========================= */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 1.5rem;
+    }
+
+    /* NAVBAR */
+    #main-nav ul {
+        flex-direction: column;
+    }
+
+    #main-nav ul li a {
+        display: block;
+        margin: .3rem 0;
+    }
+
+    /* HEADER */
+    #header h1 {
+        font-size: 2.4rem;
+    }
+
+    /* ARTICLES */
+    .articles-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    /* ARTICLE PAGE */
+    .meta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .5rem;
+    }
+
+    /* FOOTER */
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-container>div:last-child {
+        grid-column: 1;
+    }
+
+    .footer-container img {
+        margin: auto;
+    }
+}
